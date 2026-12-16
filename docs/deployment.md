@@ -3,6 +3,7 @@
 ## 1) Staging deploy
 
 Staging is configured in `wrangler.jsonc` as `env.staging` (`name: roundword-staging`).
+Staging has no public URL by default. The smoke checks below require a separately configured staging endpoint.
 
 ```bash
 npm run build
@@ -65,8 +66,9 @@ curl -sS -w "\\nHTTP %{http_code}\\n" \
 
 ## 3) Production deploy
 
-Production is served from `https://roundword.donghyunlee.me`, and the production
-configuration binds this custom domain directly.
+Confirm that Wrangler targets the `playgrove` account before deploying.
+The only production URL is `https://roundword.playgrove.workers.dev`.
+Keep `workers_dev` enabled and `preview_urls` disabled, with no custom domain or route.
 
 Deploy production with the default production environment:
 

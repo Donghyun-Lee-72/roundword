@@ -2,8 +2,8 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "roundword",
   "main": "src/entry.py",
-  "workers_dev": false,
-  "routes": [{ "pattern": "roundword.donghyunlee.me", "custom_domain": true }],
+  "workers_dev": true,
+  "preview_urls": false,
   "compatibility_date": "2026-08-25",
   "compatibility_flags": ["python_workers"],
   "assets": {
@@ -19,6 +19,7 @@
   "env": {
     "staging": {
       "name": "roundword-staging",
+      "workers_dev": false,
       "vars": {
         "ROOM_IDLE_TTL_MS": "60000",
         "ROOM_FINISHED_TTL_MS": "60000",
