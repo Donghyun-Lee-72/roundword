@@ -48,7 +48,7 @@ npm run dev:edge
 
 프런트엔드만 빠르게 확인하려면 `npm run dev`를 사용합니다. 이 경우 API는 따로 실행되지 않습니다.
 
-운영 서비스는 [roundword.donghyunlee.me](https://roundword.donghyunlee.me)에서 제공합니다.
+운영 서비스는 [roundword.playgrove.workers.dev](https://roundword.playgrove.workers.dev)에서 제공합니다.
 
 ## 사전 검증
 
